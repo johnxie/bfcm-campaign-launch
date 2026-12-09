@@ -228,7 +228,7 @@ Vendor-verified yearly promos for teams running this skill. Not affiliated with 
 
 | Vendor | Code | Offer | Terms |
 | --- | --- | --- | --- |
-| [Taskade · yearly plans](https://www.taskade.com/pricing) | `CYBER` | 30% off the first invoice on yearly plans | New subscribers only. Yearly plans qualify. Max monthly also meets the $70 minimum. Monthly Starter, Pro, and Business do not. Enterprise and one-time license do not. Ends December 31, 2026. Type CYBER on the payment page. |
+| [Taskade · yearly plans](https://www.taskade.com/pricing) | `CYBER` | 30% off the first year of a yearly plan | New subscribers only. Yearly plans qualify. Ends December 31, 2026. Type CYBER on the payment page. |
 
 ---
 
